@@ -1,1 +1,0 @@
-headings and landmarks
