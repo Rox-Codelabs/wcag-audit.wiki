@@ -1,8 +1,9 @@
 # WCAG-audit:
 
 ***
+In de WCAG-audit ga ik de website van de Slapping Studs IJshockeyvereniging bekijken. Dit is om te onderzoeken hoe toegankelijk de website is, want "het web is voor iedereen". Het is daarom belangrijk dat de website voor iedereen een goede gebruikservaring biedt, ook als je bijvoorbeeld een screenreader gebruikt of geen muis hebt.
 
-(bij het bekijken van andere mensen hun wiki zag ik dat WebTins heel goed gebruik maakte van de markdown langues  en dat heb ik geprobeerd na te doen. het is dus geen copie maar ik wilde ook graag leren hoe je hier goed gebruik van maakt https://github.com/orgs/community/discussions/31570#discussioncomment-3571340)
+(Bij het bekijken van de wiki's van andere mensen zag ik dat WebTins heel goed gebruikmaakte van de Markdown-syntax, en dat heb ik geprobeerd na te doen. Het is dus geen kopie, maar ik wilde ook graag leren hoe je hier goed gebruik van maakt. Ik heb daarnaast dit gelezen om te begrijpen hoe ik kleur kan toevoegen aan Markdown: https://github.com/orgs/community/discussions/31570#discussioncomment-3571340)
 
 ## Lighthouse accessibility score
 
@@ -13,10 +14,15 @@
 ### $\color{#ff0400}{FAILED}$
 ***
 
-Names and labels 
+$\color{#ff0400}{*}$ $\color{#ff0400}{Names}$ $\color{#ff0400}{and}$ $\color{#ff0400}{labels }$
 <img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/e4e46f55-d917-4d57-aeb9-92e4a7163b82" />
-$\color{#00ff00}{*}$
-contrast
+* De buttons hebben geen label dat door de screenreader kan worden voorgelezen, waardoor ze niet toegankelijk zijn. 
+> Om dit te verhelpen kun je een `aria-label` toevoegen.
+* Links hebben geen herkenbare naam, waardoor het voor bijvoorbeeld screenreaders niet duidelijk is dat dit een bezoekbare link is.
+> Ook om dit te verhelpen kun je een `aria-label` toevoegen aan de link. <br>
+$\color{#ff0400}{*}$ $\color{#ff0400}{Contrast}$
+* De links zijn duidelijk blauw, maar niet onderlijnd. Als je geen kleur ziet of er is weinig contrast, is het niet duidelijk dat het een link is.
+> Om dit te verhelpen moet je ervoor zorgen dat links die in een stuk tekst voorkomen altijd een contrastverschil van minimaal 3:1 hebben.
 <img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/391c6ba0-dfa1-4e0d-974d-e6ebdd71cbb6" />
 
 ### $\color{#00ff00}{Passed}$
@@ -108,6 +114,7 @@ contrast
 
 ## Handmatige test
 ***
+Hieronder zie je een overzicht van de verschillende onderdelen die Lighthouse adviseert om nog zelf met de hand te testen.
 <img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/d2235835-5cfe-413b-9d0f-2c9bafc58fe8" />
 
 ## Keyboard navigatie
@@ -117,7 +124,7 @@ contrast
 <br>
 
 * Interactive elements indicate their purpose and state
-> $\color{#ff0400}{FAIL}$ - _Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements._ De links zijn duidelijk onderlijnd en blauw, en wanneer je eroverheen hovert, verandert de cursor om aan te geven dat ze klikbaar zijn. Als de link al bezocht is, verandert de weergave niet visueel, maar voor een screenreader wordt wel aangegeven dat de link bezocht is.
+> $\color{#ff0400}{FAIL}$ - _Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements._ De links zijn duidelijk blauw, maar niet onderlijnd. Als je geen kleur ziet of er is weinig contrast, is het niet duidelijk dat het een link is. Wanneer je eroverheen hovert, verandert de cursor om aan te geven dat ze klikbaar zijn, wat wel goed is. Als de link al bezocht is, verandert de weergave niet visueel, maar voor een screenreader wordt wel aangegeven dat de link bezocht is.
 <br>
 
 * The page has a logical tab order
