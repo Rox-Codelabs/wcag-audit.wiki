@@ -18,9 +18,6 @@ Names and labels
 contrast
 <img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/391c6ba0-dfa1-4e0d-974d-e6ebdd71cbb6" />
 
-Manually check:
-<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/d2235835-5cfe-413b-9d0f-2c9bafc58fe8" />
-
 ### $\color{#00ff00}{Passed}$
 ***
 
@@ -89,6 +86,8 @@ Manually check:
 
 ## Handmatige test
 ***
+Manually check:
+<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/d2235835-5cfe-413b-9d0f-2c9bafc58fe8" />
 
 ## Keyboard navigatie
 ***
