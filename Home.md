@@ -88,7 +88,7 @@ $\color{#ff0400}{*}$ $\color{#ff0400}{Contrast}$
 >Screen readers have a specific way of announcing lists. Ensuring proper list structure aids screen reader output.
 <br>
 
-* List items are contained within $\color{#00ff00}{ul}$ , $\color{#00ff00}{ol}$ or $\color{#00ff00}{<menu>}$ parent elements
+* List items are contained within $\color{#00ff00}{ul}$ , $\color{#00ff00}{ol}$ or $\color{#00ff00}{menu}$ parent elements
 >Screen readers require list items $\color{#42f581}{li}$ to be contained within a parent $\color{#42f581}{ul}$, $\color{#42f581}{ol}$ or $\color{#42f581}{menu}$ to be announced properly.
 <br>
 
@@ -109,7 +109,7 @@ $\color{#ff0400}{*}$ $\color{#ff0400}{Contrast}$
 <br>
 
 * Tables have different content in the summary attribute and $\color{#00ff00}{caption}$.
->The summary attribute should describe the table structure, while $\color{#42f581}{<caption>}$ should have the onscreen title. Accurate table mark-up helps users of screen readers.
+>The summary attribute should describe the table structure, while $\color{#42f581}{caption}$ should have the onscreen title. Accurate table mark-up helps users of screen readers.
 <br>
 
 ## Handmatige test
