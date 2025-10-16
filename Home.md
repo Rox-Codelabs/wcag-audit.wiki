@@ -108,7 +108,7 @@ $\color{#ff0400}{*}$ $\color{#ff0400}{Contrast}$
 >Informative elements should aim for short, descriptive alternative text. Alternative text that is exactly the same as the text adjacent to the link or image is potentially confusing for screen reader users, because the text will be read twice.
 <br>
 
-* Tables have different content in the summary attribute and $\color{#00ff00}{<caption>}$.
+* Tables have different content in the summary attribute and $\color{#00ff00}{caption}$.
 >The summary attribute should describe the table structure, while $\color{#42f581}{<caption>}$ should have the onscreen title. Accurate table mark-up helps users of screen readers.
 <br>
 
