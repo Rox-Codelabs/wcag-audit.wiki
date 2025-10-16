@@ -165,6 +165,6 @@ Er zijn geen op maat gemaakte interactieve elementen zoals sliders, dropdowns of
 ## Headings and Landmarks
 ***
 * HTML5 landmark elements are used to improve navigation
-> $\color{#ff0400}{FAIL}$ - _Landmark elements (<main>, <nav>, etc.) are used to improve the keyboard navigation of the page for assistive technology._ Er wordt slecht gebruikgemaakt van landmarks; er worden veel <div>-elementen gebruikt.
+> $\color{#ff0400}{FAIL}$ - _Landmark elements `<main>`, `<nav>`, etc. are used to improve the keyboard navigation of the page for assistive technology._ Er wordt slecht gebruikgemaakt van landmarks; er worden veel <div>-elementen gebruikt.
 <br>
 
