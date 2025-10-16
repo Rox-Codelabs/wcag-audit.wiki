@@ -150,6 +150,8 @@ Hieronder zie je een overzicht van de verschillende onderdelen die Lighthouse ad
 > $\color{#00ff00}{PASS}$ - _Offscreen content is hidden with display: none or aria-hidden=true._ In de navigatiebalk zijn sommige items uitklapbaar en verborgen met display: none. Verder heb ik geen offscreen content gevonden die niet correct is verborgen met aria-hidden="true".
 <br> 
 
+De afbeeldingen op de pagina hadden slechte alt-teksten, zoals "graphic image" of "random picture". Dit zou moeten worden verbeterd door een echte beschrijving toe te voegen van wat er zichtbaar is, zodat ook mensen die een screenreader gebruiken weten wat er op de afbeelding te zien is.
+
 ## Interactive Elements
 ***
 Er zijn geen op maat gemaakte interactieve elementen zoals sliders, dropdowns of toggle switches die geen standaard HTML-elementen zijn. Daarom heb ik deze onderdelen niet kunnen controleren.
